@@ -1,0 +1,5 @@
+torch==2.8.0
+transformers==5.25.1
+triton==3.4.0
+safetensors>=0.4.5
+numpy>=1.26.0
