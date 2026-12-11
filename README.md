@@ -2,6 +2,17 @@
 
 Official code for **"Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models"**.
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.13983">
+    <img src="assets/dcmd_bridge_architecture.png" alt="DCMD-Bridge method overview" width="100%">
+  </a>
+</p>
+<p align="center">
+  <em>DCMD-Bridge method overview. The frozen prefix path feeds two independently distilled heads inside one full-frame static CUDA graph, with offline calibration through the frozen waveform and backbone consumers.</em>
+</p>
+
+- **Paper**: [arXiv:2612.13983](https://arxiv.org/abs/2612.13983)
+- **Hugging Face Paper**: [https://huggingface.co/papers/2612.13983](https://huggingface.co/papers/2612.13983)
 - **Repository**: `https://github.com/tangdoou/DCMD-Bridge`
 - **Checkpoints & Audio Demos**: `https://huggingface.co/tangdoou/DCMD-Bridge`
 
@@ -118,10 +129,14 @@ python scripts/generate_speech.py \
 
 ```bibtex
 @misc{tang2026dcmdbridge,
-  title  = {Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models},
-  author = {Yixuan Tang},
-  year   = {2026},
-  note   = {Code: https://github.com/tangdoou/DCMD-Bridge}
+  title         = {Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models},
+  author        = {Yixuan Tang},
+  year          = {2026},
+  eprint        = {2612.13983},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SD},
+  url           = {https://arxiv.org/abs/2612.13983},
+  note          = {Code: https://github.com/tangdoou/DCMD-Bridge}
 }
 ```
 
